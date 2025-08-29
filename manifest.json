@@ -1,0 +1,21 @@
+{
+  "name": "Gaahim",
+  "short_name": "Gaahim",
+  "start_url": "https://www.gaahim.in/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2196f3",
+  "description": "Daily New Articals And Videos",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDEt2w0P4Hs6KR01bUf4eNbu67pEVn-Dw39c7fVtzNazkqeorS7icK48yMF_zbdVeWQ-sPmk4ByxexVKZnztvhSaYhlYoL9MNg-iMeHk-N0GAqGu51AXK_Y0PH6eg6sAhpqXkEseBeraQSHGpuWgALmCexZPJxDi800Bhlk2sHJ8iu85NpXl-YiTemVUM/s1600/Favicon%20copy.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiI4aUOj-VhyphenhyphenXYP_noL-pMmVUWcW9CI1DI1_9XQ0Gxd_bqrOun5whE0iuILASU2dFfYMaIap7eiS9u0tGsDK1VgRg8Yr-Q9obNJUgoXLwOAX5mOxeR3QIowrrESnoL_OxBHio8ww2OyRBCDBGy0Y8uIL_TuvCtWCHGaHGWAMEDkYrfXqz0zE8reTGsVM6s/s320/Favicon.PNG",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
